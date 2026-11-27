@@ -13,7 +13,7 @@ An enterprise-grade, high-performance web application designed for Chartered Acc
 ---
 
 ## 🚀 Live Demo & Repository
-- **Live Application URL:** [https://filesure-cin-checker.vercel.app](https://filesure-cin-checker.vercel.app) *(or see deployment section below)*
+- **Live Application URL:** https://filesurein.vercel.app/
 - **GitHub Repository:** [https://github.com/your-username/filesure-cin-checker](https://github.com/your-username/filesure-cin-checker)
 
 ---
@@ -160,31 +160,4 @@ npm run dev
 npm run build
 ```
 
----
-
-## 🌐 Deploying to Vercel or Netlify
-
-### Option A: Vercel (Recommended — 2 minutes)
-1. Push your repository to GitHub.
-2. Go to [vercel.com](https://vercel.com) and click **"Add New Project"**.
-3. Import this repository.
-4. Framework Preset: **Vite** (auto-detected).
-5. Click **"Deploy"**.
-
-### Option B: Netlify
-1. Run `npm run build` locally.
-2. Drag and drop the `dist/` folder into Netlify Drop, or connect your GitHub repository with build command `npm run build` and publish directory `dist`.
-
----
-
-## 📹 Video Walkthrough Guide (Under 10 Minutes)
-*(Refer to the video recording submitted with this application)*
-1. **0:00 - 1:30:** Introduction & live demonstration with presets (Blue-chip mix, Specialized entities, Malformed inputs).
-2. **1:30 - 3:00:** 500-Line bulk stress test: showing instant parsing (< 10ms), search, filter tabs, and CSV export.
-3. **3:00 - 4:30:** Proudest design decision: The 21-character visual segment inspector with color-coded chips and MCA Act citations.
-4. **4:30 - 6:30:** Code walkthrough (`parser.ts`, `types.ts`, and `mcaConstants.ts`).
-5. **6:30 - 8:30:** AI Collaboration Story: The Telangana `TG` vs. `TS` issue and the LLPIN centralized allotment oversight caught during human review.
-6. **8:30 - 9:30:** Conclusion and readiness for the FileSure live round.
-
----
 © FileSure.in Tech Assignment Submission. Built with precision and care.
