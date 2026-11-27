@@ -37,19 +37,19 @@ export const DetailModal: React.FC<DetailModalProps> = ({ item, onClose }) => {
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="bg-slate-900 px-6 py-5 text-white flex items-center justify-between">
-          <div className="flex items-center space-x-3">
-            <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${
+        <div className="bg-slate-900 px-4 sm:px-6 py-4 sm:py-5 text-white flex items-start sm:items-center justify-between gap-3">
+          <div className="flex items-start sm:items-center space-x-3 min-w-0 flex-1">
+            <div className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex-shrink-0 flex items-center justify-center ${
               item.isValid ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30' : 'bg-rose-500/20 text-rose-400 border border-rose-500/30'
             }`}>
               {item.isValid ? <CheckCircle2 className="w-5 h-5" /> : <AlertTriangle className="w-5 h-5" />}
             </div>
-            <div>
-              <div className="flex items-center space-x-2">
-                <span className="font-mono text-lg font-bold tracking-wider">
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                <span className="font-mono text-sm sm:text-lg font-bold tracking-tight sm:tracking-wider break-all">
                   {item.cleanedInput}
                 </span>
-                <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full ${
+                <span className={`text-[10px] sm:text-[11px] font-semibold px-2 py-0.5 rounded-full whitespace-nowrap flex-shrink-0 ${
                   item.isValid 
                     ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
                     : 'bg-rose-500/20 text-rose-300 border border-rose-500/30'
@@ -57,7 +57,7 @@ export const DetailModal: React.FC<DetailModalProps> = ({ item, onClose }) => {
                   {item.isValid ? 'Valid Record' : 'Invalid Record'}
                 </span>
               </div>
-              <p className="text-xs text-slate-400 mt-0.5">
+              <p className="text-[11px] sm:text-xs text-slate-400 mt-1 truncate">
                 Line #{item.lineNumber} • {item.entityType} • {item.listingStatus}
               </p>
             </div>
@@ -65,14 +65,14 @@ export const DetailModal: React.FC<DetailModalProps> = ({ item, onClose }) => {
 
           <button
             onClick={onClose}
-            className="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700 flex items-center justify-center transition"
+            className="w-8 h-8 rounded-lg bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700 flex-shrink-0 flex items-center justify-center transition"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Modal Body */}
-        <div className="p-6 space-y-6 max-h-[75vh] overflow-y-auto">
+        <div className="p-4 sm:p-6 space-y-5 sm:space-y-6 max-h-[75vh] overflow-y-auto">
           {/* Segment Visualizer Bar */}
           <div>
             <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">
@@ -226,8 +226,8 @@ export const DetailModal: React.FC<DetailModalProps> = ({ item, onClose }) => {
             <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">
               Granular Segment Inspection
             </h4>
-            <div className="border border-slate-200 rounded-xl overflow-hidden text-xs">
-              <table className="w-full text-left">
+            <div className="border border-slate-200 rounded-xl overflow-x-auto text-xs">
+              <table className="w-full text-left min-w-[480px] sm:min-w-0">
                 <thead className="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
                   <tr>
                     <th className="py-2 px-3">Segment</th>
